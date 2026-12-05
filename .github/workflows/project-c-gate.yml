@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install pytest
+        run: pip install pytest
+
       - name: Install Ollama
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
