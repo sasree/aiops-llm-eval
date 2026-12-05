@@ -1,0 +1,11 @@
+[2026-11-22T09:31:05Z] STAGE 1/6 deploy-iso START host=pvt-test-05 image=A-2026.11-build-1046
+[2026-11-22T09:31:05Z] STAGE 1/6 deploy-iso OK (39s)
+[2026-11-22T09:31:05Z] STAGE 2/6 generate-patch START version=A-2026.11-build-1046
+[2026-11-22T09:31:05Z] STAGE 2/6 generate-patch OK patch=pvt-patch-1046-to-1047.bin (20s)
+[2026-11-22T09:31:05Z] STAGE 3/6 apply-patch START stack=pvt-stack-fake-10 patch=pvt-patch-1046-to-1047.bin
+[2026-11-22T09:31:05Z] STAGE 3/6 apply-patch OK (13s)
+[2026-11-22T09:31:05Z] STAGE 4/6 stack-status START stack=pvt-stack-fake-10
+[2026-11-22T09:31:05Z] STAGE 4/6 stack-status ERROR service pvt-api DOWN, health check failed 3 times
+[2026-11-22T09:31:05Z] STAGE 4/6 stack-status ERROR service pvt-collector UP, service pvt-api DOWN
+[2026-11-22T09:31:05Z] STAGE 4/6 stack-status FAILED (2s)
+[2026-11-22T09:31:05Z] BUILD FAILED at stage 4/6 stack-status; stages 5-6 not run

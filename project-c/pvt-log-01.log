@@ -1,0 +1,9 @@
+[2026-11-21T08:02:11Z] STAGE 1/6 deploy-iso START host=pvt-test-01 image=A-2026.11-build-1042
+[2026-11-21T08:02:11Z] STAGE 1/6 deploy-iso OK (41s)
+[2026-11-21T08:05:40Z] STAGE 2/6 generate-patch START version=A-2026.11-build-1042
+[2026-11-21T08:05:40Z] STAGE 2/6 generate-patch OK patch=pvt-patch-1042-to-1043.bin (18s)
+[2026-11-21T08:07:02Z] STAGE 3/6 apply-patch START stack=pvt-stack-fake-7 patch=pvt-patch-1042-to-1043.bin
+[2026-11-21T08:07:03Z] STAGE 3/6 apply-patch ERROR PATCH_APPLY_FAILED checksum mismatch: expected sha256:9f2c…a1, got sha256:71bd…e4
+[2026-11-21T08:07:03Z] STAGE 3/6 apply-patch ERROR patch file pvt-patch-1042-to-1043.bin failed verification, aborting apply
+[2026-11-21T08:07:03Z] STAGE 3/6 apply-patch FAILED (1s)
+[2026-11-21T08:07:03Z] BUILD FAILED at stage 3/6 apply-patch; stages 4-6 not run

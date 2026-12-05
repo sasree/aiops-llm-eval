@@ -1,0 +1,4 @@
+[2026-11-22T08:11:27Z] STAGE 1/6 deploy-iso START host=pvt-test-04 image=A-2026.11-build-1045
+[2026-11-22T08:11:27Z] STAGE 1/6 deploy-iso ERROR ISO build failed: checksum of base image A-2026.11-build-1045 did not verify
+[2026-11-22T08:11:27Z] STAGE 1/6 deploy-iso FAILED (4s)
+[2026-11-22T08:11:27Z] BUILD FAILED at stage 1/6 deploy-iso; stages 2-6 not run

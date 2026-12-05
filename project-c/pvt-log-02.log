@@ -1,0 +1,13 @@
+[2026-11-21T09:14:02Z] STAGE 1/6 deploy-iso START host=pvt-test-02 image=A-2026.11-build-1043
+[2026-11-21T09:14:02Z] STAGE 1/6 deploy-iso OK (38s)
+[2026-11-21T09:15:31Z] STAGE 2/6 generate-patch START version=A-2026.11-build-1043
+[2026-11-21T09:15:31Z] STAGE 2/6 generate-patch OK patch=pvt-patch-1043-to-1044.bin (21s)
+[2026-11-21T09:16:10Z] STAGE 3/6 apply-patch START stack=pvt-stack-fake-8 patch=pvt-patch-1043-to-1044.bin
+[2026-11-21T09:16:10Z] STAGE 3/6 apply-patch OK (12s)
+[2026-11-21T09:16:10Z] STAGE 4/6 stack-status START stack=pvt-stack-fake-8
+[2026-11-21T09:16:10Z] STAGE 4/6 stack-status OK all services UP (9s)
+[2026-11-21T09:17:44Z] STAGE 5/6 prepare-stack START stack=pvt-stack-fake-8
+[2026-11-21T09:17:44Z] STAGE 5/6 prepare-stack ERROR disk full on /var/lib/pvt: 0 bytes free, need 2.4 GB for test data
+[2026-11-21T09:17:44Z] STAGE 5/6 prepare-stack ERROR cannot write test data bundle, aborting prepare
+[2026-11-21T09:17:44Z] STAGE 5/6 prepare-stack FAILED (1s)
+[2026-11-21T09:17:44Z] BUILD FAILED at stage 5/6 prepare-stack; stage 6 not run

@@ -1,0 +1,7 @@
+[2026-11-22T10:44:18Z] STAGE 1/6 deploy-iso START host=pvt-test-06 image=A-2026.11-build-1047
+[2026-11-22T10:44:18Z] STAGE 1/6 deploy-iso OK (41s)
+[2026-11-22T10:44:18Z] STAGE 2/6 generate-patch START version=A-2026.11-build-1047
+[2026-11-22T10:44:18Z] STAGE 2/6 generate-patch ERROR source repo unreachable: connection timed out after 60s
+[2026-11-22T10:44:18Z] STAGE 2/6 generate-patch ERROR cannot fetch base version A-2026.11-build-1047, aborting patch generation
+[2026-11-22T10:44:18Z] STAGE 2/6 generate-patch FAILED (61s)
+[2026-11-22T10:44:18Z] BUILD FAILED at stage 2/6 generate-patch; stages 3-6 not run
